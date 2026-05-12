@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — The LineUp</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0f0f0f;
+      color: #e5e5e5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+
+    a {
+      color: #a78bfa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrapper {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 0 96px;
+    }
+
+    /* Header */
+    .header {
+      margin-bottom: 48px;
+      border-bottom: 1px solid #1e1e2e;
+      padding-bottom: 32px;
+    }
+
+    .app-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7C3AED;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: #888;
+    }
+
+    /* Intro callout */
+    .intro-callout {
+      background-color: #18182a;
+      border-left: 3px solid #7C3AED;
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin-bottom: 48px;
+      color: #c4c4d4;
+      font-size: 15px;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #1e1e2e;
+    }
+
+    h2 .section-number {
+      color: #7C3AED;
+      margin-right: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: #c4c4d4;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Lists */
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 14px;
+      color: #c4c4d4;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Data table */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .data-table th {
+      background-color: #18182a;
+      color: #7C3AED;
+      font-weight: 600;
+      text-align: left;
+      padding: 10px 14px;
+      border: 1px solid #2a2a3e;
+    }
+
+    .data-table td {
+      padding: 10px 14px;
+      border: 1px solid #1e1e2e;
+      color: #c4c4d4;
+      vertical-align: top;
+    }
+
+    .data-table tr:nth-child(even) td {
+      background-color: #111120;
+    }
+
+    /* Third-party cards */
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .service-card {
+      background-color: #18182a;
+      border: 1px solid #2a2a3e;
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+
+    .service-card .service-name {
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .service-card .service-purpose {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 10px;
+    }
+
+    .service-card a {
+      font-size: 12px;
+    }
+
+    /* Highlight box */
+    .highlight-box {
+      background-color: #18182a;
+      border: 1px solid #2a2a3e;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .highlight-box p {
+      margin-bottom: 10px;
+    }
+
+    /* Contact block */
+    .contact-block {
+      background-color: #18182a;
+      border: 1px solid #2a2a3e;
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+
+    .contact-block .contact-name {
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .contact-block .contact-role {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 14px;
+    }
+
+    .contact-block a {
+      font-size: 15px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid #1e1e2e;
+      font-size: 13px;
+      color: #555;
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      h1 { font-size: 28px; }
+      .data-table { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <!-- Header -->
+    <div class="header">
+      <span class="app-label">The LineUp</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: May 2026 &nbsp;&bull;&nbsp; Applies to iOS</p>
+    </div>
+
+    <!-- Introduction callout -->
+    <div class="intro-callout">
+      Your privacy matters. This policy explains what information The LineUp collects, why we collect it, and how it is used. We keep things simple: we do not sell your data, we do not run ads, and we collect only what the app needs to work.
+    </div>
+
+    <!-- 1. Introduction -->
+    <section id="introduction">
+      <h2><span class="section-number">1.</span>Introduction</h2>
+      <p>
+        The LineUp is a mobile app for iOS designed to connect line dancing DJs with their patrons. DJs can create and manage events; patrons can discover nearby events, check in to venues, and receive updates. The app is developed and operated by <strong>Matthew Ahmadi</strong> ("we," "us," or "our").
+      </p>
+      <p>
+        By using The LineUp, you agree to the collection and use of information described in this policy. If you do not agree, please do not use the app.
+      </p>
+    </section>
+
+    <!-- 2. Information We Collect -->
+    <section id="information-we-collect">
+      <h2><span class="section-number">2.</span>Information We Collect</h2>
+      <p>We collect the following categories of information, depending on your account type:</p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Who It Applies To</th>
+            <th>Required?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Email address</strong></td>
+            <td>DJs &amp; Patrons</td>
+            <td>Yes — used for sign-in and account management</td>
+          </tr>
+          <tr>
+            <td><strong>Display name</strong></td>
+            <td>Patrons</td>
+            <td>No — you may skip this during onboarding</td>
+          </tr>
+          <tr>
+            <td><strong>Profile photo</strong></td>
+            <td>DJs only</td>
+            <td>Optional — used on your public DJ profile</td>
+          </tr>
+          <tr>
+            <td><strong>Precise location</strong></td>
+            <td>DJs &amp; Patrons</td>
+            <td>Only while the app is in use — used to show nearby events and enable venue check-ins</td>
+          </tr>
+          <tr>
+            <td><strong>Push notification token</strong></td>
+            <td>DJs &amp; Patrons</td>
+            <td>Required if you enable notifications — used to send event reminders and check-in alerts</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>Authentication methods:</strong> DJs sign in with an email address and password. Patrons sign in using a one-time passcode (OTP) sent to their email — no password is stored.
+      </p>
+      <p>
+        We do not collect payment card numbers. Subscription billing for DJs is handled entirely by RevenueCat and Apple; see Section 5 for details.
+      </p>
+    </section>
+
+    <!-- 3. How We Use Your Information -->
+    <section id="how-we-use">
+      <h2><span class="section-number">3.</span>How We Use Your Information</h2>
+      <p>We use the data we collect solely to operate and improve The LineUp:</p>
+      <ul>
+        <li><strong>Account creation and authentication</strong> — your email is used to create your account and verify your identity at sign-in.</li>
+        <li><strong>Event discovery</strong> — precise location (only while the app is open) is used to show you DJ events near you.</li>
+        <li><strong>Venue check-ins</strong> — location is used to verify that you are physically present at an event when you check in.</li>
+        <li><strong>Push notifications</strong> — your device token is used to send you reminders about upcoming events and confirmation of check-ins. You can disable notifications at any time in your iOS Settings.</li>
+        <li><strong>DJ profiles</strong> — your display name and profile photo (if provided) are shown on your public DJ listing within the app.</li>
+        <li><strong>DJ subscriptions</strong> — your account is linked to your subscription status to unlock DJ-tier features. Billing is processed by Apple and RevenueCat.</li>
+      </ul>
+      <p>We do not use your data for advertising, profiling, or any purpose beyond what is listed above.</p>
+    </section>
+
+    <!-- 4. Data Storage & Security -->
+    <section id="data-storage">
+      <h2><span class="section-number">4.</span>Data Storage &amp; Security</h2>
+      <p>
+        Your data is stored in <strong>Supabase</strong>, a managed backend platform hosted on <strong>Amazon Web Services (AWS)</strong> infrastructure in the United States. Supabase uses industry-standard security practices including encryption in transit (TLS) and encryption at rest.
+      </p>
+      <p>
+        Profile photos uploaded by DJs are stored in Supabase's cloud storage service and are accessible only within the app.
+      </p>
+      <p>
+        Location data is used in real time to power event discovery and check-ins. We do not store a history of your location.
+      </p>
+      <p>
+        While we take reasonable steps to protect your information, no system is completely immune to security risks. If you believe your account has been compromised, please contact us immediately.
+      </p>
+    </section>
+
+    <!-- 5. Third-Party Services -->
+    <section id="third-party">
+      <h2><span class="section-number">5.</span>Third-Party Services</h2>
+      <p>The LineUp uses a small number of trusted third-party services to function. Each service has access only to the data necessary for its specific purpose:</p>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-name">Supabase</div>
+          <div class="service-purpose">Database, authentication, and file storage</div>
+          <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy &rarr;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-name">RevenueCat</div>
+          <div class="service-purpose">DJ subscription management and in-app purchase tracking</div>
+          <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy &rarr;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-name">Apple (App Store)</div>
+          <div class="service-purpose">App distribution, in-app purchases, and push notifications (APNs)</div>
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy &rarr;</a>
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <p><strong>We do not sell, rent, or share your personal information with any third party for advertising or marketing purposes.</strong> There are no ad networks or data brokers involved in The LineUp.</p>
+      </div>
+    </section>
+
+    <!-- 6. Your Rights -->
+    <section id="your-rights">
+      <h2><span class="section-number">6.</span>Your Rights</h2>
+      <p>You have control over your data. Here is what you can do:</p>
+      <ul>
+        <li><strong>Access your data</strong> — contact us to request a summary of the personal information we hold about you.</li>
+        <li><strong>Correct your data</strong> — update your display name or profile photo directly within the app. To change your email address, contact us.</li>
+        <li><strong>Delete your account</strong> — to permanently delete your account and all associated data, send a request to <a href="mailto:mattahmadi62@gmail.com">mattahmadi62@gmail.com</a>. We will process deletion requests within 30 days.</li>
+        <li><strong>Disable location access</strong> — go to iOS Settings &rarr; The LineUp &rarr; Location and change the permission. Note that some app features (event discovery and check-ins) require location to work.</li>
+        <li><strong>Disable notifications</strong> — go to iOS Settings &rarr; Notifications &rarr; The LineUp to turn off push notifications at any time.</li>
+      </ul>
+      <p>
+        Depending on where you live, you may have additional rights under applicable law (such as the CCPA in California or GDPR in the European Economic Area). If you would like to exercise any data rights, please reach out using the contact information in Section 8.
+      </p>
+    </section>
+
+    <!-- 7. Children's Privacy -->
+    <section id="childrens-privacy">
+      <h2><span class="section-number">7.</span>Children's Privacy</h2>
+      <p>
+        The LineUp is not directed at children under the age of 13, and we do not knowingly collect personal information from anyone under 13. If you believe a child under 13 has created an account, please contact us at <a href="mailto:mattahmadi62@gmail.com">mattahmadi62@gmail.com</a> and we will promptly delete the account and any associated data.
+      </p>
+    </section>
+
+    <!-- 8. Contact Us -->
+    <section id="contact">
+      <h2><span class="section-number">8.</span>Contact Us</h2>
+      <p>If you have questions, concerns, or requests related to this Privacy Policy or your data, please reach out:</p>
+
+      <div class="contact-block">
+        <div class="contact-name">Matthew Ahmadi</div>
+        <div class="contact-role">Developer &amp; Data Controller — The LineUp</div>
+        <a href="mailto:mattahmadi62@gmail.com">mattahmadi62@gmail.com</a>
+      </div>
+
+      <p style="margin-top: 20px;">
+        We aim to respond to all privacy-related inquiries within 5 business days.
+      </p>
+      <p>
+        This policy may be updated from time to time. If we make material changes, we will update the "Last updated" date at the top of this page. Continued use of the app after changes are posted constitutes your acceptance of the revised policy.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+      &copy; 2026 Matthew Ahmadi &nbsp;&bull;&nbsp; The LineUp &nbsp;&bull;&nbsp; All rights reserved
+    </div>
+
+  </div>
+</body>
+</html>
